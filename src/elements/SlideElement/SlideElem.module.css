@@ -1,0 +1,107 @@
+:root {
+  --size: 20px;
+}
+
+.DraggableRight {
+  position: absolute;
+  bottom: calc((100% + var(--size))/2 - var(--size));
+  left: calc(100% + var(--size));;
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}
+
+.DraggableBottom {
+  position: absolute;
+  top: calc(100% + var(--size));
+  left: calc((100% + var(--size))/2 - var(--size));
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}
+
+.DraggableLeft {
+  position: absolute;
+  bottom: calc((100% + var(--size))/2 - var(--size));
+  left: -30px;
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}
+
+.DraggableTop {
+  position: absolute;
+  bottom: calc(100% + var(--size));
+  left: calc((100% + var(--size))/2 - var(--size));
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}
+
+.DraggableLeftTop {
+  position: absolute;
+  bottom: calc(100% + var(--size));
+  left: -30px;
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}
+
+.DraggableLeftBottom {
+  position: absolute;
+  top: calc(100% + var(--size));
+  left: -30px;
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}
+
+.DraggableRigthTop {
+  position: absolute;
+  bottom: calc(100% + var(--size));
+  left: calc(100% + var(--size));
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}
+
+.DraggableRigthBottom {
+  position: absolute;
+  top: calc(100% + var(--size));
+  left: calc(100% + var(--size));
+  background: rgb(255, 255, 255);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 10px;
+  width: 10px;
+}

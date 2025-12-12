@@ -1,0 +1,13 @@
+.button {
+  padding: 10px;
+  color: white;
+  background-color: black;
+  border-radius: 10px;
+  border: 1px solid white;
+  transition: transform ease 0.3s;
+}
+
+.button:hover {
+  transform: translateY(5px);
+  transition: transform ease 0.3s;
+}

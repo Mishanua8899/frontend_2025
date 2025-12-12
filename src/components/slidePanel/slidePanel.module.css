@@ -1,0 +1,44 @@
+.slidePanel {
+  box-sizing: border-box;
+  font-family: sans-serif;
+  padding: 10px;
+  height: 80vh;
+  width: 15vw;
+  display: flex;
+  background-color: #f5f5f5;
+  flex-flow: column;
+  align-items: center;
+  float: left;
+  overflow: scroll;
+}
+
+.slideItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: grab;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.slideNumber {
+  min-width: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+.headline {
+  text-align: center;
+  color: black;
+}
+
+.slideAndIndex {
+  display: flex;
+  gap: 5px;
+  margin: 0 5px 10px 0;
+  overflow: hidden;
+}

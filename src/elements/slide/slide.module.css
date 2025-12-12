@@ -1,0 +1,14 @@
+.slide {
+  width: 100%;
+  height: 100%;
+}
+
+.Draggable {
+  background: rgba(1, 1, 1, 0.2);
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-top: 1px solid black;
+  cursor: col-resize;
+  height: 20px;
+  width: 10px;
+}
